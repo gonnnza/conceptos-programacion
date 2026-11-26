@@ -6,11 +6,6 @@
 
 Apuntes, definiciones, ejemplos y decisiones — escritos para entenderlos mejor y para poder volver a ellos cuando haga falta.
 
-[![Último commit](https://img.shields.io/github/last-commit/gonnnza/conceptos-programacion?style=for-the-badge&logo=github&color=2f81f7)](https://github.com/gonnnza/conceptos-programacion/commits/main)
-[![Tamaño](https://img.shields.io/github/repo-size/gonnnza/conceptos-programacion?style=for-the-badge&logo=git&color=7c3aed)](https://github.com/gonnnza/conceptos-programacion)
-[![En progreso](https://img.shields.io/badge/estado-en%20progreso-orange?style=for-the-badge&logo=book)](https://github.com/gonnnza/conceptos-programacion)
-[![Hecho con](https://img.shields.io/badge/hecho%20con-Obsidian%20%2B%20Git-purple?style=for-the-badge&logo=obsidian)](https://obsidian.md/)
-
 </div>
 
 ---
