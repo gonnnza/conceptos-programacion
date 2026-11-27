@@ -1,0 +1,1 @@
+Dice que agregar a mas personas a un proyecto de por si atrasado no significa que este aumente su velocidad, ya que hay mas canales de comunicacion
