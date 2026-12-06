@@ -1,0 +1,5 @@
+- Intangible
+- Variabilidad -> Facilidad de cambio que incrementa la deuda tecnica
+- Alta complejidad
+- Conformabilidad -> Adaptación obligatoria a sistemas heredados
+- Costo Margen Nulo -> Esfuerzo concentrado en diseño y ingenieria

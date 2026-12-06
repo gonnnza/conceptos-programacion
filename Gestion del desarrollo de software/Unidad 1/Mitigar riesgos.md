@@ -1,0 +1,1 @@
+Tomar medidas para reducir la probabilidad de que ocurra un problema o disminuir el daño que causaría si llega a pasar

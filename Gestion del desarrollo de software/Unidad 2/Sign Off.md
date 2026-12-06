@@ -1,0 +1,1 @@
+Firma de aceptacion -> Acto Formal mediante cual el sponsor aprueba las evidencias de validacion de manera definitiva

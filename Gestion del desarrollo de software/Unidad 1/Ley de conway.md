@@ -1,0 +1,1 @@
+Las organizaciones diseñan sistemas que imitan sus estructuras de comunicacion

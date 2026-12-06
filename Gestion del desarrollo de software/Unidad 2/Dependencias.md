@@ -1,0 +1,1 @@
+Acoplamientos logicos o temporales internos o externos

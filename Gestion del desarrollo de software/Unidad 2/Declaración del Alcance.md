@@ -1,0 +1,1 @@
+Documento que define con precisión **qué incluye y qué NO incluye un proyecto**
