@@ -1,0 +1,1 @@
+conocimiento documentado que puede aprovecharse en futuros proyectos.

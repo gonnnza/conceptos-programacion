@@ -1,0 +1,1 @@
+Agarrar una tarea y dividirla en actividad mas especificas /pequeñas

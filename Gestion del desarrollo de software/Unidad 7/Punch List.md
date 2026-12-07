@@ -1,0 +1,1 @@
+documento donde se registran los defectos **no críticos que quedaron pendientes después de las UAT**.

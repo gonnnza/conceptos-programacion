@@ -1,0 +1,1 @@
+Comprueba que el software esté construido correctamente según las especificaciones técnicas

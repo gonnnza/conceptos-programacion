@@ -1,0 +1,1 @@
+comparar lo planificado con lo realmente ejecutado (tiempo, costo y alcance) e investigar las causas de las diferencias

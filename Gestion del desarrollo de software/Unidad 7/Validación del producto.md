@@ -1,0 +1,1 @@
+Comprueba que el software realmente resuelva las necesidades del usuario o del negocio

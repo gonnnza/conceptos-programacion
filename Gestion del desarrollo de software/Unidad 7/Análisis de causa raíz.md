@@ -1,0 +1,1 @@
+identificar por qué ocurrió un problema, en lugar de limitarse a describirlo.

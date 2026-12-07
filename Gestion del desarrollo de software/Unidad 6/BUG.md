@@ -1,0 +1,1 @@
+Error en el software donde el comportamiento real no coincide con el esperado 

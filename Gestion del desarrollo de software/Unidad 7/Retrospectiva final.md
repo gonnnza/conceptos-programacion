@@ -1,0 +1,1 @@
+reunión donde el equipo analiza qué salió bien, qué salió mal y qué debería mejorarse.

@@ -1,0 +1,1 @@
+Una condición de incertidumbre previamente identificada y analizada en el _Risk Register_ que efectivamente ha ocurrido

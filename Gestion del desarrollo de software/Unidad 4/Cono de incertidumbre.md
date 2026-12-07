@@ -1,0 +1,1 @@
+**Al principio de un proyecto sabemos poco, por lo tanto, nuestras estimaciones pueden estar muy equivocadas. A medida que avanzamos, conocemos mejor el sistema y podemos estimar con mayor precisión.**

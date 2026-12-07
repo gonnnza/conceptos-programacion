@@ -1,0 +1,1 @@
+Es cuando el cliente o responsable autorizado **aprueba oficialmente el entregable**, dejando constancia de que cumple con lo acordado

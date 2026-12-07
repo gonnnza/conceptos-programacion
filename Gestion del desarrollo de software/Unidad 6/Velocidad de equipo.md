@@ -1,0 +1,1 @@
+Cantidad de puntos de historia que el equipo entrega en cada sprint 
